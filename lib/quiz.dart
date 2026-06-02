@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'quiz_brain.dart';
 import 'package:rflutter_alert/rflutter_alert.dart';
+
 QuizBrain quizBrain = QuizBrain();
 void main() => runApp(Quizzler());
 
@@ -51,12 +52,15 @@ class _QuizPageState extends State<QuizPage> {
     });
   }
 
+  List myTexts = [Text('Hello'), Text('Welcome')];
+
   @override
   Widget build(BuildContext context) {
     return Column(
       mainAxisAlignment: MainAxisAlignment.spaceBetween,
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
+        ...myTexts,
         Expanded(
           flex: 5,
           child: Padding(
